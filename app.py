@@ -492,12 +492,12 @@ def main():
 
             # 点击续期按钮
             print("⏳ 等待续期按钮可用并点击...")
-            time.sleep(5) 
+            time.sleep(10) 
 
             modal_button_clicked = False
             try:
                 selector = 'div[role="dialog"] button.btn-primary' 
-                sb.click(selector, timeout=8)
+                sb.click(selector, timeout=13)
                 modal_button_clicked = True
                 print("✅ 已点击续期按钮")
             except Exception as e:
