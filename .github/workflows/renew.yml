@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 jobs:
-  Renew-Katabump:
+  Renew-bot:
     runs-on: ubuntu-latest
     permissions:
       contents: write
